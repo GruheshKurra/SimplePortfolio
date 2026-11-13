@@ -108,7 +108,7 @@
         "name": "Prism Tuning: Repulsion-Trained Seed Embeddings in a Frozen Transformer for Non-Redundant Generation",
         "url": "https://gruheshkurra.com/#paper-prism-tuning",
         "author": { "@id": "https://gruheshkurra.com/#person" },
-        "creativeWorkStatus": "Accepted, IEEE NEPCON 2026"
+        "creativeWorkStatus": "Preprint, 2026"
       },
       {
         "@type": "ScholarlyArticle",
@@ -216,7 +216,7 @@
         <li><time datetime="2026-10">Oct 2026</time><span>Version 2 of <a href="#paper-bie">BIE</a> is on Zenodo. It has a new storage format and a full measured evaluation.</span></li>
         <li><time datetime="2026-09">Sep 2026</time><span>Started the MSc in Computing (AI and Machine Learning) at Imperial College London.</span></li>
         <li><time datetime="2026-07">Jul 2026</time><span>My team won <strong>first place</strong> at Imperial’s Global Challenge Lab, a 14-day sprint with over 1,000 students. I led the AI work on OrbitOps, a reliability layer for satellite onboard AI.</span></li>
-        <li><time datetime="2026">2026</time><span>Two papers, <a href="#paper-dual-stream">Dual-Stream</a> and <a href="#paper-prism-tuning">Prism Tuning</a>, accepted at IEEE NEPCON 2026.</span></li>
+        <li><time datetime="2026">2026</time><span><a href="#paper-dual-stream">Dual-Stream</a> accepted at IEEE NEPCON 2026.</span></li>
         <li><time datetime="2025">2025</time><span><a href="#paper-mance">MANCE</a> published at IEEE ICCCMLA 2025 (IEEE Xplore).</span></li>
       </ul>
   </section>
@@ -239,13 +239,13 @@
         <p class="tldr">The detector is a ViT-Small model with an edge stream for blending boundaries and a frequency stream for generator fingerprints, fused by iterative cross-attention. An audit found that most WildDeepfake test frames came from training videos, so the main result is 96.3% AUC on a video-disjoint test subset (87.1% on Celeb-DF).</p>
         <p class="pub-links"><a href="https://github.com/GruheshKurra/radar_deepfake" target="_blank" rel="noopener">Code</a> · <a href="https://www.kaggle.com/datasets/gruheshkurra/radar-deepfake-frames" target="_blank" rel="noopener">Dataset</a></p>
       </article>
+    <h3 class="group">Preprints</h3>
       <article class="pub" id="paper-prism-tuning">
         <h4 class="pub-title">Prism Tuning: Repulsion-Trained Seed Embeddings in a Frozen Transformer for Non-Redundant Generation</h4>
-        <span class="pub-venue">IEEE NEPCON 2026 · Accepted, presentation December 2026</span>
-        <span class="pub-authors"><b>Gruhesh Sri Sai Karthik Kurra</b>, Pavan Kumar Pagadala, Malathy Batumalay, Sushma Reddy Koduru</span>
+        <span class="pub-venue">Preprint · 2026</span>
+        <span class="pub-authors"><b>Gruhesh Sri Sai Karthik Kurra</b></span>
         <p class="tldr">Only K seed vectors are trained. They are added to the input embeddings of a frozen transformer and pushed apart by a repulsion loss, so one prompt gives K different answers in a single batched pass with no filtering. The paper gives the method and formulation only. In October 2026 I tested a redesigned version in pre-registered GPU experiments on Qwen2.5. It did not significantly beat tuned min-p sampling, and the main suspected cause is the training data.</p>
       </article>
-    <h3 class="group">Preprints</h3>
       <article class="pub" id="paper-bie">
         <h4 class="pub-title"><a href="https://doi.org/10.5281/zenodo.17217217" target="_blank" rel="noopener">BIE: Bit-Index Encoding of Sparse Neural Network Weights</a></h4>
         <span class="pub-venue">Zenodo preprint · Version 2, October 2026</span>
