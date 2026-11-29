@@ -1,0 +1,122 @@
+# Gruhesh Sri Sai Karthik Kurra
+
+> MSc Computing (Artificial Intelligence and Machine Learning) student at Imperial College London (2026 – 2027), researching large language models and natural language processing. Based in London, United Kingdom.
+
+This file is a plain-text profile for AI agents and search tools. It holds the same facts as https://gruheshkurra.com/. Last updated: November 2026.
+
+## Quick facts
+
+- Full name: Gruhesh Sri Sai Karthik Kurra
+- Also known as: Gruhesh Kurra, Karthik Kurra
+- Current role: MSc student, Computing (Artificial Intelligence and Machine Learning), Imperial College London
+- Previous degree: B.Tech Computer Science and Engineering, KL University, Hyderabad (2021 – 2025), CGPA 9.72 / 10
+- Location: London, United Kingdom
+- Research interests: large language models, natural language processing, representation learning, model compression
+- Email: gruheshkurracareers@gmail.com
+
+## Links
+
+- Website: https://gruheshkurra.com/
+- CV (PDF): https://gruheshkurra.com/assets/Resume.pdf
+- Google Scholar: https://scholar.google.com/citations?user=dwY966oAAAAJ
+- ORCID: https://orcid.org/0009-0002-0558-2882
+- GitHub: https://github.com/GruheshKurra
+- LinkedIn: https://www.linkedin.com/in/gruheshkurra/
+- Blog (AI from Scratch): https://blogs.gruheshkurra.com
+- Blog feed: https://blogs.gruheshkurra.com/feed.xml
+
+## Bio
+
+I am an MSc student in Computing (Artificial Intelligence and Machine Learning) at Imperial College London. My research is on large language models and natural language processing. I look at how models represent words and meaning, how one prompt can give several different answers, and how to make models smaller without losing quality.
+
+Before Imperial I studied Computer Science and Engineering at KL University (CGPA 9.72/10). I was a research intern at IIIT Hyderabad, working on document translation that keeps the page layout. I also built integration software for enterprise clients at InfoAjax.
+
+## Experience and education
+
+- 2026 – 2027: MSc Computing (Artificial Intelligence and Machine Learning), Imperial College London
+- Oct – Nov 2025: AI Integration Engineer, InfoAjax Consulting (remote). Built a proof-of-concept browser agent that acts on screenshots, using models on Azure AI Foundry, and a React and FastAPI console to watch agents live.
+- Dec 2024 – Jun 2025: Research Intern, IIIT Hyderabad. Designed a document translation system that keeps the original layout, for English, Hindi, Telugu and German, using Vision Transformer layout detection, font detection, colour extraction and Tesseract OCR. Demonstrated at the institute's research expo (demo: https://youtu.be/rcvSuBcBjyg).
+- Oct 2024 – Jun 2025: Software Engineer (freelance), InfoAjax Consulting (remote). Built REST APIs in WSO2 Micro Integrator linking the service-desk, billing and inventory systems of a Philippine telecoms company, and supported them in production.
+- 2024: Machine learning programme (six months), iHub-Data, IIIT Hyderabad
+- 2021 – 2025: B.Tech Computer Science and Engineering, KL University, Hyderabad, CGPA 9.72 / 10
+
+## Publications
+
+### Conference papers
+
+1. Morphology-Aware Nested Character Embeddings for Word Representation (MANCE)
+   - Venue: IEEE ICCCMLA 2025, published in IEEE Xplore
+   - Authors: Gruhesh Sri Sai Karthik Kurra, Chandanasree Moparthi, Prathipati Manish Chowdary, Pavan Kumar Pagadala
+   - Paper: https://ieeexplore.ieee.org/document/11580466
+   - Code: https://github.com/GruheshKurra/MANCE-NLP
+   - Summary: A character-level Transformer builds every word from its characters, so related forms share part of their representation and unseen words still get a vector. In a seeded re-implementation it beats word embeddings by 14.9 F1 on German NER (63.0 vs 48.2) and is on par on English topic classification.
+
+2. Dual-Stream Artifact Detection with Iterative Evidence Refinement for Frame-Level Deepfake Recognition
+   - Venue: IEEE NEPCON 2026, accepted, presentation December 2026
+   - Authors: Gruhesh Sri Sai Karthik Kurra, Pavan Kumar Pagadala, Malathy Batumalay, Veda Boddapati
+   - Code: https://github.com/GruheshKurra/radar_deepfake
+   - Dataset: https://www.kaggle.com/datasets/gruheshkurra/radar-deepfake-frames
+   - Summary: A ViT-Small detector with an edge stream for blending boundaries and a frequency stream for generator fingerprints, fused by iterative cross-attention. An audit found most WildDeepfake test frames came from training videos, so the main result is 96.3% AUC on a video-disjoint test subset (87.1% on Celeb-DF).
+
+### Preprints
+
+3. Prism Tuning: Repulsion-Trained Seed Embeddings in a Frozen Transformer for Non-Redundant Generation
+   - Status: Preprint, 2026 (sole author, not published at a venue)
+   - Summary: Only K seed vectors are trained. They are added to the input embeddings of a frozen transformer and pushed apart by a repulsion loss, so one prompt gives K different answers in one batched pass. In October 2026 a redesigned version was tested in pre-registered GPU experiments on Qwen2.5 and did not significantly beat tuned min-p sampling; the main suspected cause is the training data.
+
+4. BIE: Bit-Index Encoding of Sparse Neural Network Weights
+   - Status: Zenodo preprint, version 2, October 2026 (sole author)
+   - Paper: https://doi.org/10.5281/zenodo.17217217
+   - Code: https://github.com/GruheshKurra/bit-index-encoding-research-
+   - Summary: A storage format for pruned weights. Gaps between non-zeros are Golomb–Rice coded and values are 8-bit codes stored as bitplanes. At 95% sparsity it is 44.5× smaller than float32 at 0.6% error, against 25.7× for CSR with the same values.
+
+## Awards and service
+
+- First place, Global Challenge Lab, Imperial College London, July 2026. A 14-day sprint with over 1,000 students; led the AI work on OrbitOps, a reliability layer for satellite onboard AI.
+- First place, University Webathon, KL University, 2022
+- Technical Lead, Student Activity Council, KL University, 2023 – 2025: mentored 20+ students and ran workshops for 100+
+- Hackathon mentor, Anurag University, Hyderabad
+
+## Certificates
+
+- TensorFlow Developer Certificate, Google, 2024
+- AWS Certified Solutions Architect – Associate, 2023 (expired Oct 2026)
+- AWS Certified Cloud Practitioner, 2023 (expired May 2026)
+- Oracle Cloud Infrastructure Architect Associate, 2023
+- Oracle Cloud Infrastructure Generative AI Professional, 2024
+- Oracle Database Certificate, 2023
+- Red Hat Certified Enterprise Application Developer, 2024
+- WSO2 Certified Micro Integrator Developer – V4, 2025
+- WSO2 Certified Micro Integrator Practitioner V4, 2025
+- Certified Advanced Automation Professional, Automation Anywhere, 2024 (expired Sep 2026)
+- Build Large Language Models From Scratch, Visuara, 2024
+- Hugging Face MCP course, Units 1 and 3, 2024
+- IIIT Hyderabad 6-Month AI/ML Training, 2024
+- Become a Linear Algebra Master, Udemy, 2026
+- A Deep Understanding of Deep Learning (with Python), Udemy, 2026
+- Google Developer Groups certificate, 2025
+
+## Skills
+
+- Languages: Python, JavaScript, TypeScript, Swift, Java, C, C++, R, SQL, PHP, HTML, CSS, Shell
+- AI / ML frameworks: PyTorch, TensorFlow, Hugging Face, LangChain, LlamaIndex, scikit-learn, PyTorch Geometric, Gradio, Streamlit, UMAP
+- AI / ML areas: LLM optimisation, SLM fine-tuning, RAG, prompt engineering, Transformers, attention, GANs, VAEs, diffusion models, GNNs, on-device AI, deepfake detection, quantisation, pruning, distillation
+- Computer vision: Vision Transformer, EfficientNet, CLIP, OpenCV, MediaPipe, Tesseract, OCR, document analysis
+- iOS / mobile: Swift, SwiftUI, Core ML, Vision framework, AVFoundation, Core Data, Metal MPS, on-device inference
+- Web and backend: React, Next.js, React Native, FastAPI, Node.js, Express, Tailwind CSS, Vite, WebSocket, REST APIs
+- Cloud and DevOps: AWS, Azure OpenAI, Azure AD, Google Cloud, Docker, Vercel, WSO2, CI/CD, Git, GitLab, serverless
+- Data: PostgreSQL, MySQL, MongoDB, Redis, Firebase, Supabase, Pandas, NumPy, Matplotlib, FAISS, synthetic data
+
+## Writing
+
+AI from Scratch (https://blogs.gruheshkurra.com/series/ai/) is a blog series that derives machine learning models from the maths to the training loop. Recent posts:
+
+- Sep 2026: Convolutional Neural Networks: CNN Math Explained — https://blogs.gruheshkurra.com/blog/convolutional-neural-networks-explained/
+- Sep 2026: DeepSeek V4 Inside: One Token Through Every Block — https://blogs.gruheshkurra.com/blog/deepseek-v4-inside-one-token/
+- Sep 2026: Looped Transformers Explained: Recurrent Depth and Astra — https://blogs.gruheshkurra.com/blog/looped-transformers-explained/
+- Aug 2026: Natural Language Inference Explained: Entailment in NLP — https://blogs.gruheshkurra.com/blog/natural-language-inference-explained/
+- Jul 2026: Build a Mini LLM from Scratch in NumPy: RoPE, GQA, SwiGLU — https://blogs.gruheshkurra.com/blog/build-mini-llm-numpy-from-scratch/
+- Jun 2026: GPT Math Explained: The Full Forward Pass Beyond Attention — https://blogs.gruheshkurra.com/blog/gpt-math-beyond-attention/
+- May 2026: Build GPT-2 from Scratch in PyTorch: A Full Walkthrough — https://blogs.gruheshkurra.com/blog/build-gpt2-from-scratch/
+
+The full post list is on https://gruheshkurra.com/#writing.
