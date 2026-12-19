@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 250" width="920" height="250" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title>Prism-MCL: gain over tuned min-p sampling with 95% bootstrap intervals</title>
+<rect width="920" height="250" fill="#ffffff"/>
+<text x="30" y="34" font-size="16" font-weight="600" fill="#1b2130">Gain over tuned min-p sampling at matched quality (95% CI, 42 held-out categories)</text>
+<g font-size="13" fill="#555" text-anchor="middle">
+  <line x1="300" y1="200" x2="880" y2="200" stroke="#bbb"/>
+  <line x1="438.1" y1="62" x2="438.1" y2="200" stroke="#d33" stroke-dasharray="4 4"/>
+  <text x="300" y="220">−0.20</text><text x="438.1" y="220">0</text><text x="576.2" y="220">+0.20</text><text x="714.3" y="220">+0.40</text><text x="852.4" y="220">+0.60</text>
+  <line x1="300" y1="200" x2="300" y2="205" stroke="#bbb"/><line x1="576.2" y1="200" x2="576.2" y2="205" stroke="#bbb"/><line x1="714.3" y1="200" x2="714.3" y2="205" stroke="#bbb"/><line x1="852.4" y1="200" x2="852.4" y2="205" stroke="#bbb"/>
+  <text x="590" y="242" font-size="12" fill="#888">No interval excludes zero (red line), so no variant is a significant gain.</text>
+</g>
+<g font-size="14" fill="#1b2130">
+  <text x="30" y="96">Input seeds, best arm</text>
+  <line x1="398.0" y1="91" x2="535.5" y2="91" stroke="#333" stroke-width="2"/>
+  <circle cx="471.2" cy="91" r="6" fill="#333"/>
+  <text x="545" y="96" font-size="12" fill="#666">+0.048 [−0.058, +0.141]</text>
+
+  <text x="30" y="156">Attention seeds + LoRA</text>
+  <line x1="326.9" y1="151" x2="555.5" y2="151" stroke="#333" stroke-width="2"/>
+  <circle cx="443.6" cy="151" r="6" fill="#333"/>
+  <text x="565" y="156" font-size="12" fill="#666">+0.008 [−0.161, +0.170]</text>
+
+</g>
+</svg>
