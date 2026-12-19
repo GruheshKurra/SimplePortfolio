@@ -2,7 +2,7 @@
 
 > MSc Computing (Artificial Intelligence and Machine Learning) student at Imperial College London (2026 – 2027), researching large language models and natural language processing. Based in London, United Kingdom.
 
-This file is a plain-text profile for AI agents and search tools. It holds the same facts as https://gruheshkurra.com/. Last updated: November 2026.
+This file is a plain-text profile for AI agents and search tools. It holds the same facts as https://gruheshkurra.com/. Last updated: December 2026.
 
 ## Quick facts
 
@@ -52,7 +52,7 @@ Before Imperial I studied Computer Science and Engineering at KL University (CGP
    - Summary: A character-level Transformer builds every word from its characters, so related forms share part of their representation and unseen words still get a vector. In a seeded re-implementation it beats word embeddings by 14.9 F1 on German NER (63.0 vs 48.2) and is on par on English topic classification.
 
 2. Dual-Stream Artifact Detection with Iterative Evidence Refinement for Frame-Level Deepfake Recognition
-   - Venue: IEEE NEPCON 2026, accepted, presentation December 2026
+   - Venue: IEEE NEPCON 2026, presented 12 December 2026
    - Authors: Gruhesh Sri Sai Karthik Kurra, Pavan Kumar Pagadala, Malathy Batumalay, Veda Boddapati
    - Code: https://github.com/GruheshKurra/radar_deepfake
    - Dataset: https://www.kaggle.com/datasets/gruheshkurra/radar-deepfake-frames
@@ -79,6 +79,7 @@ Before Imperial I studied Computer Science and Engineering at KL University (CGP
 
 ## Certificates
 
+- [Certificate of Presentation — IEEE NEPCON 2026](https://gruheshkurra.com/assets/certificates/NEPCON2026_Certificate_081310.png), IEEE Nepal Section, December 2026
 - TensorFlow Developer Certificate, Google, 2024
 - AWS Certified Solutions Architect – Associate, 2023 (expired Oct 2026)
 - AWS Certified Cloud Practitioner, 2023 (expired May 2026)
