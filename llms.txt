@@ -11,7 +11,7 @@ This file is a plain-text profile for AI agents and search tools. It holds the s
 - Current role: MSc student, Computing (Artificial Intelligence and Machine Learning), Imperial College London
 - Previous degree: B.Tech Computer Science and Engineering, KL University, Hyderabad (2021 – 2025), CGPA 9.72 / 10
 - Location: London, United Kingdom
-- Research interests: large language models and NLP: representation learning, controllable and diverse generation, efficient models
+- Research interests: NLP, NLP with reinforcement learning, and new architectures for large language models; also representation learning, diverse generation and efficient models
 - Email: gruheshkurracareers@gmail.com
 
 ## Links
@@ -33,7 +33,7 @@ I am an MSc student in Computing (Artificial Intelligence and Machine Learning) 
 - Diverse generation: how can one prompt give several different, valid answers in one pass, and beat a well-tuned sampler fairly? Prism Tuning and Prism-MCL ask this, and so far the honest answer is "not yet".
 - Efficiency: how small and cheap can a model get before quality drops? BIE stores pruned weights in a compact format.
 
-Next I want to work on controllable and diverse generation in language models, measured against strong baselines with pre-registered tests.
+My main interests are NLP, NLP combined with reinforcement learning, and new architectures for language models: finding new ways for LLMs to work, not only scaling the ones we have. I want to test each idea against strong baselines with pre-registered experiments.
 
 Before Imperial I studied Computer Science and Engineering at KL University (CGPA 9.72/10) and was a research intern at IIIT Hyderabad, working on document translation that keeps the page layout.
 
@@ -95,13 +95,22 @@ Before Imperial I studied Computer Science and Engineering at KL University (CGP
 
 ## Certificates
 
-- [Certificate of Presentation — IEEE NEPCON 2026](https://gruheshkurra.com/assets/certificates/NEPCON2026_Certificate_081310.png), IEEE Nepal Section, December 2026
 - TensorFlow Developer Certificate, Google, 2024
+- AWS Certified Solutions Architect – Associate, 2023 (expired Oct 2026)
+- AWS Certified Cloud Practitioner, 2023 (expired May 2026)
+- Oracle Cloud Infrastructure Architect Associate, 2023
 - Oracle Cloud Infrastructure Generative AI Professional, 2024
+- Oracle Database Certificate, 2023
 - Red Hat Certified Enterprise Application Developer, 2024
 - WSO2 Certified Micro Integrator Developer – V4, 2025
 - WSO2 Certified Micro Integrator Practitioner V4, 2025
+- Certified Advanced Automation Professional, Automation Anywhere, 2024 (expired Sep 2026)
+- Build Large Language Models From Scratch, Visuara, 2024
+- Hugging Face MCP course, Units 1 and 3, 2024
 - IIIT Hyderabad 6-Month AI/ML Training, 2024
+- Become a Linear Algebra Master, Udemy, 2026
+- A Deep Understanding of Deep Learning (with Python), Udemy, 2026
+- Google Developer Groups certificate, 2025
 
 ## Skills
 
