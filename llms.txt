@@ -39,7 +39,12 @@ Before Imperial I studied Computer Science and Engineering at KL University (CGP
 
 ## Experience and education
 
-- 2026 – 2027: MSc Computing (Artificial Intelligence and Machine Learning), Imperial College London
+- 2026 – 2027: MSc Computing (Artificial Intelligence and Machine Learning), Imperial College London. Autumn modules: Machine Learning, Mathematics for Machine Learning, Reinforcement Learning, Computer Vision. Selected coursework marks (not final module grades):
+  - Predicting 2020 house prices from 1990 data under distribution shift: MLP from scratch, moment matching, fine-tuning, cross-attention with LoRA (group of four, 99%)
+  - "Kryptonite-3.0 Is Solvable", a conference-style coursework report testing a mock paper's claims (group of four, first author, 97%)
+  - Neural network library in NumPy and a PyTorch regressor (group, 100%)
+  - Stereo vision: SIFT, RANSAC fundamental matrix, rectification, SGBM disparity (individual, 100%)
+  - Reinforcement learning: MDPs, dynamic programming, Monte Carlo and temporal-difference methods (individual, 100%)
 - Oct – Nov 2025: AI Integration Engineer, InfoAjax Consulting (remote). Built a proof-of-concept browser agent that acts on screenshots, using models on Azure AI Foundry, and a React and FastAPI console to watch agents live.
 - Dec 2024 – Jun 2025: Research Intern, IIIT Hyderabad. Designed a document translation system that keeps the original layout, for English, Hindi, Telugu and German, using Vision Transformer layout detection, font detection, colour extraction and Tesseract OCR. Demonstrated at the institute's research expo (demo: https://youtu.be/rcvSuBcBjyg).
 - Oct 2024 – Jun 2025: Software Engineer (freelance), InfoAjax Consulting (remote). Built REST APIs in WSO2 Micro Integrator linking the service-desk, billing and inventory systems of a Philippine telecoms company, and supported them in production.
@@ -58,7 +63,7 @@ Before Imperial I studied Computer Science and Engineering at KL University (CGP
    - Summary: A character-level Transformer builds every word from its characters, so related forms share part of their representation and unseen words still get a vector. In a seeded re-implementation it beats word embeddings by 14.9 F1 on German NER (63.0 vs 48.2) and is on par on English topic classification.
 
 2. Dual-Stream Artifact Detection with Iterative Evidence Refinement for Frame-Level Deepfake Recognition
-   - Venue: IEEE NEPCON 2026, accepted, presentation December 2026
+   - Venue: IEEE NEPCON 2026, presented 12 December 2026
    - Authors: Gruhesh Sri Sai Karthik Kurra, Pavan Kumar Pagadala, Malathy Batumalay, Veda Boddapati
    - Code: https://github.com/GruheshKurra/radar_deepfake
    - Dataset: https://www.kaggle.com/datasets/gruheshkurra/radar-deepfake-frames
@@ -68,7 +73,7 @@ Before Imperial I studied Computer Science and Engineering at KL University (CGP
 
 3. Prism Tuning: Repulsion-Trained Seed Embeddings in a Frozen Transformer for Non-Redundant Generation
    - Status: Preprint, 2026 (sole author, not published at a venue)
-   - Summary: Only K seed vectors are trained. They are added to the input embeddings of a frozen transformer and pushed apart by a repulsion loss, so one prompt gives K different answers in one batched pass. In October 2026 a redesigned version was tested in pre-registered GPU experiments on Qwen2.5 and did not significantly beat tuned min-p sampling; the main suspected cause is the training data.
+   - Summary: Only K seed vectors are trained. They are added to the input embeddings of a frozen transformer and pushed apart by a repulsion loss, so that one prompt can give K different answers in one batched pass. In October 2026 a redesigned version was tested in pre-registered GPU experiments on Qwen2.5 and did not significantly beat tuned min-p sampling; the main suspected cause is the training data.
 
 4. BIE: Bit-Index Encoding of Sparse Neural Network Weights
    - Status: Zenodo preprint, version 2, October 2026 (sole author)
@@ -90,33 +95,19 @@ Before Imperial I studied Computer Science and Engineering at KL University (CGP
 
 ## Certificates
 
+- [Certificate of Presentation — IEEE NEPCON 2026](https://gruheshkurra.com/assets/certificates/NEPCON2026_Certificate_081310.png), IEEE Nepal Section, December 2026
 - TensorFlow Developer Certificate, Google, 2024
-- AWS Certified Solutions Architect – Associate, 2023 (expired Oct 2026)
-- AWS Certified Cloud Practitioner, 2023 (expired May 2026)
-- Oracle Cloud Infrastructure Architect Associate, 2023
 - Oracle Cloud Infrastructure Generative AI Professional, 2024
-- Oracle Database Certificate, 2023
 - Red Hat Certified Enterprise Application Developer, 2024
 - WSO2 Certified Micro Integrator Developer – V4, 2025
 - WSO2 Certified Micro Integrator Practitioner V4, 2025
-- Certified Advanced Automation Professional, Automation Anywhere, 2024 (expired Sep 2026)
-- Build Large Language Models From Scratch, Visuara, 2024
-- Hugging Face MCP course, Units 1 and 3, 2024
 - IIIT Hyderabad 6-Month AI/ML Training, 2024
-- Become a Linear Algebra Master, Udemy, 2026
-- A Deep Understanding of Deep Learning (with Python), Udemy, 2026
-- Google Developer Groups certificate, 2025
 
 ## Skills
 
-- Languages: Python, JavaScript, TypeScript, Swift, Java, C, C++, R, SQL, PHP, HTML, CSS, Shell
-- AI / ML frameworks: PyTorch, TensorFlow, Hugging Face, LangChain, LlamaIndex, scikit-learn, PyTorch Geometric, Gradio, Streamlit, UMAP
-- AI / ML areas: LLM optimisation, SLM fine-tuning, RAG, prompt engineering, Transformers, attention, GANs, VAEs, diffusion models, GNNs, on-device AI, deepfake detection, quantisation, pruning, distillation
-- Computer vision: Vision Transformer, EfficientNet, CLIP, OpenCV, MediaPipe, Tesseract, OCR, document analysis
-- iOS / mobile: Swift, SwiftUI, Core ML, Vision framework, AVFoundation, Core Data, Metal MPS, on-device inference
-- Web and backend: React, Next.js, React Native, FastAPI, Node.js, Express, Tailwind CSS, Vite, WebSocket, REST APIs
-- Cloud and DevOps: AWS, Azure OpenAI, Azure AD, Google Cloud, Docker, Vercel, WSO2, CI/CD, Git, GitLab, serverless
-- Data: PostgreSQL, MySQL, MongoDB, Redis, Firebase, Supabase, Pandas, NumPy, Matplotlib, FAISS, synthetic data
+- Core: Python, PyTorch, Hugging Face Transformers, NumPy, scikit-learn, pandas, LoRA, Transformers, character-level representations, Vision Transformers, OpenCV, Tesseract OCR
+- Research practice: experiment design and pre-registration, data-leakage audits
+- Engineering: SQL, FastAPI, Docker, Git, Linux and Bash
 
 ## Writing
 
