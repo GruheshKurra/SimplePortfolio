@@ -125,3 +125,8 @@ h1 { font-size: 34px; font-weight: normal; padding: 0; margin: 0; }
 /* Footer */
 .footer { margin-top: 60px; padding-bottom: 60px; font-size: 14px; }
 .footer .fine { color: #999; }
+.cert-dialog { border: none; border-radius: 6px; padding: 16px; max-width: min(92vw, 1000px); max-height: 92vh; box-shadow: 0 10px 40px rgba(0,0,0,.3); }
+.cert-dialog::backdrop { background: rgba(0,0,0,.6); }
+.cert-dialog img { display: block; max-width: 100%; max-height: calc(92vh - 90px); margin: 0 auto; object-fit: contain; }
+.cert-dialog p { margin: 10px 0 0; text-align: center; font-size: 15px; color: #333; }
+.cert-close { position: absolute; top: 4px; right: 8px; border: none; background: none; font-size: 26px; line-height: 1; cursor: pointer; color: #555; }
