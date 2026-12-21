@@ -117,6 +117,15 @@ Before Imperial I studied Computer Science and Engineering at KL University (CGP
 - Core: Python, PyTorch, Hugging Face Transformers, NumPy, scikit-learn, pandas, LoRA, Transformers, character-level representations, Vision Transformers, OpenCV, Tesseract OCR
 - Research practice: experiment design and pre-registration, data-leakage audits
 - Engineering: SQL, FastAPI, Docker, Git, Linux and Bash
+- Languages: Python, JavaScript, TypeScript, Swift, Java, C, C++, R, SQL, PHP, HTML, CSS, Shell
+- AI / ML frameworks: PyTorch, TensorFlow, Hugging Face, LangChain, LlamaIndex, scikit-learn, PyTorch Geometric, Gradio, Streamlit, UMAP
+- AI / ML areas: LLM optimisation, SLM fine-tuning, RAG, prompt engineering, Transformers, attention, GANs, VAEs, diffusion models, GNNs, on-device AI, deepfake detection, quantisation, pruning, distillation, model deployment, dataset creation, distributed training, privacy-preserving AI, voice assistants, API integration
+- Computer vision: Vision Transformer, EfficientNet, CLIP, OpenCV, MediaPipe, Tesseract, OCR, document analysis
+- iOS / mobile: Swift, SwiftUI, Core ML, Vision framework, AVFoundation, Core Data, Metal MPS, on-device inference
+- Web and backend: React, Next.js, React Native, FastAPI, Node.js, Express, Tailwind CSS, Vite, WebSocket, REST APIs
+- Cloud and DevOps: AWS, Azure OpenAI, Azure AD, Google Cloud, Docker, Vercel, WSO2, CI/CD, Git, GitLab, serverless
+- Data: PostgreSQL, MySQL, MongoDB, Redis, Firebase, Supabase, Pandas, NumPy, Matplotlib, FAISS, synthetic data
+- From MSc coursework: reinforcement learning (MDPs, DP, Monte Carlo, TD), cross-attention, distribution shift and fine-tuning, backpropagation from scratch, cross-validation and learning curves, stereo vision and epipolar geometry, SIFT and RANSAC
 
 ## Writing
 
