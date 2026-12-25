@@ -224,6 +224,13 @@
 
   <section id="projects" class="container">
     <h2 class="ctitle">research projects</h2>
+      <article class="proj" id="project-nanojev">
+        <h3>nanoJev: a 17M-parameter text encoder trained from scratch <span class="status done">Completed · Dec 2026</span></h3>
+        <p>I built a ModernBERT-style encoder in PyTorch and pretrained it on 1 billion tokens. Across 18 fine-tuning runs, I compared five stages of training with Ettin-17M. Both encoders have about 17 million parameters. Ettin was pretrained on roughly 2 trillion tokens.</p>
+        <figure class="result"><a href="assets/projects/nanojev-accuracy.svg" target="_blank" rel="noopener"><img src="assets/projects/nanojev-accuracy.svg" alt="Typed Decisions validation accuracy rose from 59.6% without pretraining to 70.3% after 1 billion tokens. Ettin reached 76.9%." width="920" height="425" loading="lazy"></a><figcaption>Each encoder was fine-tuned with three seeds. Accuracy measures agreement with the teacher model on 600 validation questions.</figcaption></figure>
+        <p>Would the model change its answer if I changed just one rule? I kept the facts fixed and reversed the correct answer by changing the rule. After ordinary fine-tuning, nanoJev got both answers right in just 1.1% of pairs with the original question wording.</p>
+        <p><a href="https://github.com/GruheshKurra/nanojev">Code and results</a> · <a href="https://blogs.gruheshkurra.com/nlp/nanojev/">Architecture and experiments</a></p>
+      </article>
       <article class="proj" id="project-prism-mcl">
         <h3>Prism-MCL: steering a frozen LLM to different answers <span class="status done">Completed · null result</span></h3>
         <p>A redesign of Prism Tuning that I designed and ran in October 2026. Each learned seed is trained by multiple-choice learning on one meaning class of the frozen model’s own answers. I tested input-prefix seeds and per-layer attention seeds with LoRA on Qwen2.5-0.5B. Every GPU run was pre-registered, and a 3B probe stopped at its pre-registered gate.</p>

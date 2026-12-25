@@ -83,6 +83,7 @@ Before Imperial I studied Computer Science and Engineering at KL University (CGP
 
 ## Research projects
 
+- nanoJev (completed, December 2026): built a 17M-parameter text encoder in PyTorch and pretrained it from scratch on 1 billion tokens. Typed Decisions validation accuracy rose from 59.6% to 70.3% across three fine-tuning seeds. Ettin-17M reached 76.9% after roughly 2 trillion pretraining tokens. Code and results: https://github.com/GruheshKurra/nanojev · Architecture: https://blogs.gruheshkurra.com/nlp/nanojev/
 - Prism-MCL (completed, null result, October 2026): a redesign of Prism Tuning. Learned seeds are trained by multiple-choice learning on one meaning class of the frozen model's own answers; input-prefix seeds and per-layer attention seeds with LoRA were tested on Qwen2.5-0.5B in pre-registered GPU runs (a 3B probe stopped at its pre-registered gate). On 42 held-out answer categories no variant significantly beat tuned min-p sampling at matched quality (best arm +0.048, 95% CI [-0.058, +0.141]). Suspected cause: the model's own samples hold only about 2.5 valid answer types per 16. Code is private.
 - OrbitOps (first place, Global Challenge Lab 2026, 14-day sprint): led the AI work on the team's design for a reliability layer for satellite onboard AI: fault injection before launch, known-answer probes in orbit to catch silent degradation, rollback to a clean copy.
 

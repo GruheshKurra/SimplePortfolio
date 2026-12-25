@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="425" viewBox="0 0 920 425" font-family="Arial, sans-serif"><title>Agreement with the teacher on Typed Decisions</title>
+<rect x="0" y="0" width="920" height="425" rx="16" fill="#f5f8fc"/>
+<text x="32" y="42" fill="#10223b" font-size="26" font-weight="700" text-anchor="start">Agreement with the teacher on Typed Decisions</text>
+<text x="32" y="72" fill="#526581" font-size="17" font-weight="500" text-anchor="start">Validation accuracy (%)    /    Dots show individual seeds. Vertical marks show the mean.</text>
+<rect x="200" y="113" width="1" height="278" rx="10" fill="#cdd8e7"/>
+<text x="200" y="103" fill="#526581" font-size="15" font-weight="500" text-anchor="middle">50</text>
+<rect x="300" y="113" width="1" height="278" rx="10" fill="#cdd8e7"/>
+<text x="300" y="103" fill="#526581" font-size="15" font-weight="500" text-anchor="middle">55</text>
+<rect x="400" y="113" width="1" height="278" rx="10" fill="#cdd8e7"/>
+<text x="400" y="103" fill="#526581" font-size="15" font-weight="500" text-anchor="middle">60</text>
+<rect x="500" y="113" width="1" height="278" rx="10" fill="#cdd8e7"/>
+<text x="500" y="103" fill="#526581" font-size="15" font-weight="500" text-anchor="middle">65</text>
+<rect x="600" y="113" width="1" height="278" rx="10" fill="#cdd8e7"/>
+<text x="600" y="103" fill="#526581" font-size="15" font-weight="500" text-anchor="middle">70</text>
+<rect x="700" y="113" width="1" height="278" rx="10" fill="#cdd8e7"/>
+<text x="700" y="103" fill="#526581" font-size="15" font-weight="500" text-anchor="middle">75</text>
+<rect x="800" y="113" width="1" height="278" rx="10" fill="#cdd8e7"/>
+<text x="800" y="103" fill="#526581" font-size="15" font-weight="500" text-anchor="middle">80</text>
+<text x="32" y="141" fill="#526581" font-size="18" font-weight="700" text-anchor="start">TF-IDF</text>
+<rect x="382.00000000000006" y="121" width="4" height="28" rx="2" fill="#526581"/>
+<circle cx="384.00000000000006" cy="135" r="4" fill="#526581"/>
+<text x="883" y="141" fill="#526581" font-size="19" font-weight="700" text-anchor="end">59.2%</text>
+<text x="32" y="181" fill="#00766b" font-size="18" font-weight="700" text-anchor="start">No pretraining</text>
+<rect x="390.2222222222223" y="161" width="4" height="28" rx="2" fill="#00766b"/>
+<circle cx="383.33333333333326" cy="167" r="4" fill="#00766b"/>
+<circle cx="370.0" cy="175" r="4" fill="#00766b"/>
+<circle cx="423.3333333333334" cy="183" r="4" fill="#00766b"/>
+<text x="883" y="181" fill="#00766b" font-size="19" font-weight="700" text-anchor="end">59.6%</text>
+<text x="32" y="221" fill="#00766b" font-size="18" font-weight="700" text-anchor="start">10M tokens</text>
+<rect x="403.55555555555543" y="201" width="4" height="28" rx="2" fill="#00766b"/>
+<circle cx="323.33333333333326" cy="207" r="4" fill="#00766b"/>
+<circle cx="436.6666666666666" cy="215" r="4" fill="#00766b"/>
+<circle cx="456.6666666666666" cy="223" r="4" fill="#00766b"/>
+<text x="883" y="221" fill="#00766b" font-size="19" font-weight="700" text-anchor="end">60.3%</text>
+<text x="32" y="261" fill="#00766b" font-size="18" font-weight="700" text-anchor="start">100M tokens</text>
+<rect x="486.88888888888886" y="241" width="4" height="28" rx="2" fill="#00766b"/>
+<circle cx="463.3333333333334" cy="247" r="4" fill="#00766b"/>
+<circle cx="463.3333333333334" cy="255" r="4" fill="#00766b"/>
+<circle cx="540.0" cy="263" r="4" fill="#00766b"/>
+<text x="883" y="261" fill="#00766b" font-size="19" font-weight="700" text-anchor="end">64.4%</text>
+<text x="32" y="301" fill="#00766b" font-size="18" font-weight="700" text-anchor="start">300M tokens</text>
+<rect x="555.7777777777777" y="281" width="4" height="28" rx="2" fill="#00766b"/>
+<circle cx="580.0" cy="287" r="4" fill="#00766b"/>
+<circle cx="513.3333333333331" cy="295" r="4" fill="#00766b"/>
+<circle cx="580.0" cy="303" r="4" fill="#00766b"/>
+<text x="883" y="301" fill="#00766b" font-size="19" font-weight="700" text-anchor="end">67.9%</text>
+<text x="32" y="341" fill="#00766b" font-size="18" font-weight="700" text-anchor="start">1B tokens</text>
+<rect x="604.6666666666665" y="321" width="4" height="28" rx="2" fill="#00766b"/>
+<circle cx="640.0" cy="327" r="4" fill="#00766b"/>
+<circle cx="646.6666666666669" cy="335" r="4" fill="#00766b"/>
+<circle cx="533.3333333333331" cy="343" r="4" fill="#00766b"/>
+<text x="883" y="341" fill="#00766b" font-size="19" font-weight="700" text-anchor="end">70.3%</text>
+<text x="32" y="381" fill="#4259bc" font-size="18" font-weight="700" text-anchor="start">Ettin-17M</text>
+<rect x="736.8888888888889" y="361" width="4" height="28" rx="2" fill="#4259bc"/>
+<circle cx="736.6666666666665" cy="367" r="4" fill="#4259bc"/>
+<circle cx="750.0" cy="375" r="4" fill="#4259bc"/>
+<circle cx="730.0" cy="383" r="4" fill="#4259bc"/>
+<text x="883" y="381" fill="#4259bc" font-size="19" font-weight="700" text-anchor="end">76.9%</text>
+</svg>
